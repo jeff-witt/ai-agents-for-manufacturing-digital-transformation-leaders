@@ -126,6 +126,20 @@ Feel free to fork, adapt, and evolve the content to fit your organization.
 
 ---
 
+## Resources & References
+
+Curated external resources relevant to AI agents and agentic workflows in manufacturing.
+
+| Resource | Description | Category |
+|----------|-------------|----------|
+| [Infor: How Agentic AI Transforms Industrial Manufacturing in 2026](https://www.infor.com/nordics/blog/agentic-ai-transforms-industrial-manufacturing-2026) | Practitioner-oriented article on deploying agentic AI agents that coordinate decisions across planning, production scheduling, and execution in manufacturing operations. | Agentic AI in Manufacturing |
+| [superwise-ai/Manufacturing_AI](https://github.com/superwise-ai/Manufacturing_AI) | Open-source predictive-maintenance platform that ingests sensor telemetry (vibration, temperature, current, pressure) and applies ML models to forecast equipment failures with Docker-based deployment. | Industrial AI / Predictive Maintenance |
+| [Deloitte: Agentic AI Strategy — Tech Trends 2026](https://www.deloitte.com/us/en/insights/topics/technology-management/tech-trends/2026/agentic-ai-strategy.html) | In-depth analysis of agentic AI adoption patterns showing 80% of enterprise apps embedding agents by 2026, with guidance on governance and orchestration frameworks relevant to manufacturing operations. | Agentic AI Strategy & Governance |
+
+*Last updated: April 2026*
+
+---
+
 ## Status
 
 🚧 **Living repository**  
